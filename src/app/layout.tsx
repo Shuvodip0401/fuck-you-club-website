@@ -34,37 +34,45 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://fuckyouclub.xyz"),
-  title: "FUCK YOU CLUB — Something Is Cooking.",
+  title: "Fuck You Club — A Global Community for Entrepreneurs & Builders",
   description:
-    "A global collective of entrepreneurs. Official landing page for FUCK YOU CLUB at fuckyouclub.xyz. EST. 2026.",
-  applicationName: "FUCK YOU CLUB",
+    "Fuck You Club is an invite-only global community for entrepreneurs, startup founders, builders and independent thinkers to connect, learn, collaborate and build together.",
+  applicationName: "Fuck You Club",
+  robots: {
+    index: true,
+    follow: true,
+  },
   keywords: [
-    "FUCK YOU CLUB",
+    "Fuck You Club",
     "fuckyouclub.xyz",
-    "entrepreneurs collective",
-    "creative studio",
-    "underground collective",
+    "global entrepreneur community",
+    "entrepreneur network",
+    "startup founders community",
+    "business networking",
+    "entrepreneurs helping entrepreneurs",
+    "startup collaboration",
   ],
-  authors: [{ name: "FUCK YOU CLUB" }],
   openGraph: {
     type: "website",
     url: "https://fuckyouclub.xyz",
-    siteName: "FUCK YOU CLUB",
-    title: "FUCK YOU CLUB — Something Is Cooking.",
-    description: "A global collective of entrepreneurs. EST. 2026.",
+    siteName: "Fuck You Club",
+    title: "Fuck You Club — A Global Community for Entrepreneurs & Builders",
+    description:
+      "Fuck You Club is an invite-only global community for entrepreneurs, startup founders, builders and independent thinkers to connect, learn, collaborate and build together.",
     images: [
       {
         url: "/brand/a_dramatic_high_contrast_black_background_with_a_c.png",
         width: 1672,
         height: 941,
-        alt: "FUCK YOU CLUB — Dramatic raven on pure black",
+        alt: "Fuck You Club — A Global Community for Entrepreneurs & Builders",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUCK YOU CLUB — Something Is Cooking.",
-    description: "A global collective of entrepreneurs. EST. 2026.",
+    title: "Fuck You Club — A Global Community for Entrepreneurs & Builders",
+    description:
+      "Fuck You Club is an invite-only global community for entrepreneurs, startup founders, builders and independent thinkers to connect, learn, collaborate and build together.",
     images: ["/brand/a_dramatic_high_contrast_black_background_with_a_c.png"],
   },
   icons: {

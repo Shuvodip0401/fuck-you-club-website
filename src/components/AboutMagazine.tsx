@@ -376,12 +376,12 @@ export function AboutMagazine() {
           aria-labelledby="heading-manifesto"
           className="border-b border-black/15 px-5 py-12 sm:px-8 sm:py-16 lg:px-10 lg:py-20"
         >
-          <p
+          <h2
             id="heading-manifesto"
             className="font-mono text-[10px] font-semibold tracking-[0.24em] text-accent uppercase"
           >
             OUR MANIFESTO
-          </p>
+          </h2>
 
           <div className="mt-6 space-y-1.5 sm:space-y-2">
             {MANIFESTO_LINES.map((line, idx) => (

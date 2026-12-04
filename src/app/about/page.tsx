@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "https://fuckyouclub.xyz/about",
-    siteName: "FUCK YOU CLUB",
+    siteName: "Fuck You Club",
     title: "About Fuck You Club | Global Entrepreneur & Startup Community",
     description:
       "Discover Fuck You Club, a global entrepreneur community connecting founders, startup builders, creators and independent thinkers to learn, collaborate and build together.",
@@ -44,15 +44,34 @@ export const metadata: Metadata = {
   },
 };
 
-const organizationJsonLd = {
+const aboutJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "FUCK YOU CLUB",
-  url: "https://fuckyouclub.xyz",
-  logo: "https://fuckyouclub.xyz/brand/fuck-you-club-icon.png",
-  foundingDate: "2026",
-  description:
-    "A global community for entrepreneurs, startup founders, creators, builders and independent thinkers.",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://fuckyouclub.xyz/#organization",
+      name: "Fuck You Club",
+      url: "https://fuckyouclub.xyz",
+      logo: "https://fuckyouclub.xyz/brand/fuck-you-club-logo-transparent.png",
+      description:
+        "An invite-only global collective of entrepreneurs, builders and independent thinkers.",
+      sameAs: ["https://www.instagram.com/fuckyouclub.xyz/"],
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://fuckyouclub.xyz/about#webpage",
+      url: "https://fuckyouclub.xyz/about",
+      name: "About Fuck You Club | Global Entrepreneur & Startup Community",
+      description:
+        "Discover Fuck You Club, a global entrepreneur community connecting founders, startup builders, creators and independent thinkers to learn, collaborate and build together.",
+      isPartOf: {
+        "@id": "https://fuckyouclub.xyz/#website",
+      },
+      about: {
+        "@id": "https://fuckyouclub.xyz/#organization",
+      },
+    },
+  ],
 };
 
 export default function AboutPage() {
@@ -61,7 +80,7 @@ export default function AboutPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(organizationJsonLd),
+          __html: JSON.stringify(aboutJsonLd),
         }}
       />
       <AboutMagazine />
